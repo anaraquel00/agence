@@ -1,0 +1,20 @@
+package com.dio.bank.agence.model;
+
+public enum BankService {
+    ACCOUNT,
+    CREDIT_CARD,
+    LOAN,
+    INVESTMENT,
+    INSURANCE,
+    MORTGAGE,
+    SAVINGS_ACCOUNT,
+    CHECKING_ACCOUNT,
+    ONLINE_BANKING,
+    MOBILE_BANKING,
+    PERSONAL_LOAN,
+    BUSINESS_LOAN,
+    AUTO_LOAN,
+    HOME_EQUITY_LOAN,
+    STUDENT_LOAN,
+    RETIREMENT_ACCOUNT
+}
